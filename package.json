@@ -9,6 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "gsap": "^3.13.0",
+    "html5-qrcode": "^2.3.8",
+    "lucide-react": "^0.553.0",
+    "lucide-react-native": "^0.553.0",
     "next": "16.0.3",
     "react": "19.2.0",
     "react-dom": "19.2.0"
